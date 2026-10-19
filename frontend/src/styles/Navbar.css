@@ -1,0 +1,65 @@
+
+.resume-navbar {
+  min-height: 76px;
+  border-bottom: 1px solid #edf0f5;
+  box-shadow: 0 3px 15px rgba(24, 34, 48, 0.03);
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #182230;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.brand-logo:hover {
+  color: #5145e5;
+}
+
+.brand-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: #eeecff;
+  color: #5145e5;
+  font-size: 23px;
+}
+
+.resume-navbar .nav-link {
+  color: #596579;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.resume-navbar .nav-link:hover {
+  color: #5145e5;
+}
+
+.navbar-cta {
+  padding: 11px 17px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+@media (max-width: 991px) {
+  .resume-navbar .navbar-nav {
+    align-items: stretch !important;
+    padding: 14px 0;
+  }
+
+  .resume-navbar .nav-link {
+    padding: 10px 0;
+  }
+
+  .navbar-cta {
+    display: inline-block;
+    margin-top: 8px;
+    text-align: center;
+  }
+}
